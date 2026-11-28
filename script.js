@@ -9,7 +9,7 @@ const CLUB = {
   },
   instagram: "",      // full URL, e.g. "https://instagram.com/yourhandle"
   groupChat: "",      // full URL to a group chat invite, e.g. a GroupMe or Discord link
-  email: ""           // e.g. "jacob@example.com"
+  email: "jmfreeman2001@gmail.com"
 };
 
 function el(tag, className, text) {
