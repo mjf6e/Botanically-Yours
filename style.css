@@ -220,6 +220,33 @@ th, td { text-align: left; vertical-align: top; padding: .9rem 1rem .9rem 0; bor
 thead th { font-family: var(--display); font-size: 1.05rem; border-bottom: 3px solid var(--ink); }
 tbody th { font-weight: 700; width: 22%; }
 
+/* Letters to Botanically Yours */
+#letters { background: var(--glass); }
+.letters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.letter {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+}
+.letter p { margin: 0; }
+.letter .topic { font-size: .95rem; }
+.letter .ask { font-style: italic; }
+.letter .reply { border-top: 2px dashed #b9d3c8; padding-top: .9rem; }
+.letter .salute { font-family: var(--display); font-weight: 700; font-style: normal; }
+.letter .sig { font-style: italic; }
+.letter .sig strong { font-family: var(--display); font-style: normal; color: var(--leaf); }
+.letters-cta { margin-top: 2.5rem; max-width: 65ch; }
+.letters-cta p { margin: 0 0 1rem; }
+
 /* Join */
 .join { background: var(--bloom); color: #fff; }
 .join .btn { background: #fff; color: var(--ink); border-color: #fff; }

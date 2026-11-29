@@ -9,7 +9,7 @@ const CLUB = {
   },
   instagram: "",      // full URL, e.g. "https://instagram.com/yourhandle"
   groupChat: "",      // full URL to a group chat invite, e.g. a GroupMe or Discord link
-  email: "jmfreeman2001@gmail.com"
+  email: "botanicallyyours2001@gmail.com"
 };
 
 function el(tag, className, text) {
@@ -57,6 +57,14 @@ function renderJoin() {
   });
 }
 
+function renderLetterLink() {
+  const a = document.getElementById("send-letter");
+  if (a && CLUB.email) {
+    a.href = "mailto:" + CLUB.email + "?subject=" + encodeURIComponent("Letter to Botanically Yours");
+  }
+}
+
 renderMeetup();
 renderJoin();
+renderLetterLink();
 document.getElementById("year").textContent = new Date().getFullYear();
