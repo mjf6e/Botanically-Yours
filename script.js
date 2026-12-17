@@ -1,11 +1,11 @@
 // Edit this block to update the site. Leave a value empty to hide it.
 const CLUB = {
   nextMeetup: {
-    title: "",        // e.g. "Cutting swap and yard walk"
-    date: "",         // e.g. "2026-12-13" (YYYY-MM-DD)
+    title: "",        // e.g. "Cutting swap and garden walk"
+    date: "",         // e.g. "2027-02-13" (YYYY-MM-DD)
     time: "",         // e.g. "10:00 AM to 12:00 PM"
-    area: "",         // general area only, e.g. "Old Northeast". No street addresses.
-    details: ""       // e.g. "Bring a cutting in a jar of water. Address goes out when you RSVP."
+    area: "",         // general area only, e.g. "Grounds" or "Belmont". No street addresses.
+    details: ""       // e.g. "Bring a cutting in a jar of water. Location goes out when you RSVP."
   },
   instagram: "",      // full URL, e.g. "https://instagram.com/yourhandle"
   groupChat: "",      // full URL to a group chat invite, e.g. a GroupMe or Discord link
@@ -34,7 +34,7 @@ function renderMeetup() {
   box.appendChild(el("p", "when", pretty));
   if (m.title) box.appendChild(el("p", "", m.title));
   if (m.time) box.appendChild(el("p", "", m.time));
-  if (m.area) box.appendChild(el("p", "", m.area + ", St. Petersburg"));
+  if (m.area) box.appendChild(el("p", "", m.area + ", Charlottesville"));
   if (m.details) box.appendChild(el("p", "", m.details));
 }
 

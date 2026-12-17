@@ -1,11 +1,13 @@
 # Botanically Yours
 
-A plant propagation and yard gardening club site for St. Petersburg, Florida. Plain HTML, CSS, and JavaScript. No build step.
+A plant propagation and gardening club site for the UVA community in Charlottesville, Virginia, inspired by Morven Farm (UVA's Sustainability Lab). Plain HTML, CSS, and JavaScript. No build step.
+
+This is an independent pilot. It is not an official program of the University of Virginia or the Morven Sustainability Lab, and it uses no UVA or Morven logos.
 
 ## Edit the site
 
 - **Meetup date, contact links:** open `script.js` and fill in the `CLUB` block at the top. Empty values stay hidden.
-- **Wording and cheat sheet:** edit `index.html`.
+- **Wording, places, cheat sheet, sample letters:** edit `index.html`.
 - **Colors and fonts:** change the variables at the top of `style.css`.
 
 ## Logo files
@@ -15,7 +17,7 @@ A plant propagation and yard gardening club site for St. Petersburg, Florida. Pl
 
 The wordmark is dark green and meant for light backgrounds.
 
-Use a general area for meetups (for example, "Old Northeast"), not a street address. Send the address to members after they RSVP.
+Use a general area for meetups (for example, "Belmont" or "Grounds"), not a street address. Send the location to members after they RSVP.
 
 ## Publish with GitHub Pages
 
