@@ -1,13 +1,13 @@
-# Botanically Yours
+# Letters to Botanically Yours
 
-A plant propagation and gardening club site for the UVA community in Charlottesville, Virginia, inspired by Morven Farm (UVA's Sustainability Lab). Plain HTML, CSS, and JavaScript. No build step.
+An advice column site for the UVA community in Charlottesville, Virginia, in which plants, trees, and other vegetation answer life's questions. Inspired by Morven Farm (UVA's Sustainability Lab). Plain HTML, CSS, and JavaScript. No build step.
 
 This is an independent pilot. It is not an official program of the University of Virginia or the Morven Sustainability Lab, and it uses no UVA or Morven logos.
 
 ## Edit the site
 
-- **Meetup date, contact links:** open `script.js` and fill in the `CLUB` block at the top. Empty values stay hidden.
-- **Wording, places, cheat sheet, sample letters:** edit `index.html`.
+- **Where letters are sent:** open `script.js` and change the `email` value in the `CLUB` block.
+- **Wording and sample letters:** edit `index.html`. Each letter is one `<article class="letter">` block.
 - **Colors and fonts:** change the variables at the top of `style.css`.
 
 ## Logo files
@@ -16,8 +16,6 @@ This is an independent pilot. It is not an official program of the University of
 - `logo.svg` is the stamp mark with a heart-shaped leaf. It is the browser tab icon and works as a small profile picture.
 
 The wordmark is dark green and meant for light backgrounds.
-
-Use a general area for meetups (for example, "Belmont" or "Grounds"), not a street address. Send the location to members after they RSVP.
 
 ## Publish with GitHub Pages
 

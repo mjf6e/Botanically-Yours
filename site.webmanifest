@@ -1,7 +1,7 @@
 {
-  "name": "Botanically Yours",
+  "name": "Letters to Botanically Yours",
   "short_name": "Botanically Yours",
-  "description": "A plant propagation and gardening club for the UVA community in Charlottesville, Virginia, inspired by Morven Farm.",
+  "description": "An advice column for the UVA community, answered by plants and inspired by Morven Farm.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#E3F1EC",
